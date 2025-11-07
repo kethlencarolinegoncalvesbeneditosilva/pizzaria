@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>La Fornalha Pizzaria</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff8f0;
+      color: #333;
+    }
+
+    /* === CABEÇALHO === */
+    header {
+      background: linear-gradient(135deg, #b22222, #8b0000);
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+      position: relative;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    }
+
+    /* === LOGO NOVA === */
+    .logo {
+      font-family: 'Georgia', serif;
+      font-size: 3.5em;
+      letter-spacing: 2px;
+      font-weight: bold;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+    }
+
+    .logo span {
+      font-size: 0.4em;
+      letter-spacing: 3px;
+      margin-top: 8px;
+      text-transform: uppercase;
+      font-weight: normal;
+      color: #ffdd99;
+    }
+
+    .logo-icon {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      animation: flame 2s infinite alternate ease-in-out;
+    }
+
+    /* Animação da chama 🍕🔥 */
+    @keyframes flame {
+      from { transform: scale(1); color: #ffcc00; }
+      to { transform: scale(1.1); color: #ff6600; }
+    }
+
+    nav {
+      background: #8b0000;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 15px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffcc66;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #b22222;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    button {
+      background: #b22222;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #8b0000;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    footer {
+      background: #8b0000;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .x {
+      height: 250px;
+      width: 250px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <div class="logo-icon">🔥🍕🔥</div>
+      La Fornalha Pizzaria
+      <span>O sabor que vem do forno à lenha</span>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#pedidos">Pedidos</a>
+    <a href="#rodizio">Rodízio</a>
+    <a href="#eventos">Eventos</a>
+    <a href="#galeria">Galeria</a>
+  </nav>
+
+  <section id="pedidos">
+    <h2>Faça seu Pedido</h2>
+    <div class="card">
+      <p>Escolha entre nossas pizzas tradicionais, especiais, veganas e doces. Monte sua pizza e finalize com Pix, cartão ou dinheiro.</p>
+      <ul>
+        <li>🍕 Calabresa, Portuguesa, Marguerita</li>
+        <li>🍕 Brie com damasco, Parma com rúcula</li>
+        <li>🍕 Veganas e doces (banana, chocolate)</li>
+      </ul>
+      <a href="montar-pizza.html"><button>Montar minha pizza</button></a>
+    </div>
+  </section>
+
+  <section id="rodizio">
+    <h2>Rodízio de Pizzas</h2>
+    <div class="card">
+      <p>De terça a domingo, das 18h às 23h. Pizza à vontade com bebida inclusa!</p>
+      <ul>
+        <li>💰 Preço fixo por pessoa</li>
+        <li>🍕 Salgadas e doces</li>
+        <li>🥤 Refrigerante ou suco incluso</li>
+      </ul>
+      <button>Reservar mesa</button>
+    </div>
+  </section>
+
+  <section id="eventos">
+    <h2>Locação para Eventos</h2>
+    <div class="card">
+      <p>Nosso espaço comporta até 80 pessoas. Ideal para aniversários, confraternizações e eventos corporativos.</p>
+      <ul>
+        <li>🎉 Pacotes com rodízio incluso</li>
+        <li>🎈 Decoração personalizada opcional</li>
+      </ul>
+      <button>Solicitar orçamento</button>
+    </div>
+  </section>
+
+  <section id="galeria">
+    <h2>Galeria de Fotos</h2>
+    <div class="gallery">
+      <img class="x" src="fachada.jpg" alt="Fachada da pizzaria">
+      <img class="x" src="la-fornalha-amparo.jpg" alt="Interior com forno à lenha">
+      <img class="x" src="pizza.jfif" alt="Pizza saindo do forno">
+      <img class="x" src="rodizio.jfif" alt="Rodízio em andamento">
+      <img class="x" src="salao.webp" alt="Evento decorado">
+      <img class="x" src="garcoe.jfif" alt="Equipe da pizzaria">
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 La Fornalha Pizzaria — Todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>

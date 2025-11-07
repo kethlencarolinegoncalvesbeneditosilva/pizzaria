@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Montar Minha Pizza | La Fornalha</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #fff8f0; margin: 0; padding: 0; }
+    header { background: #b22222; color: white; padding: 20px; text-align: center; }
+    section { padding: 30px; max-width: 800px; margin: auto; }
+    h2 { color: #b22222; }
+    .form-group { margin: 20px 0; }
+    label { display: block; margin-bottom: 5px; font-weight: bold; }
+    select, input, textarea { width: 100%; padding: 10px; border-radius: 5px; border: 1px solid #ccc; }
+    button { background: #b22222; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; }
+    button:hover { background: #8b0000; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🍕 Montar Minha Pizza</h1>
+    <p>Personalize sua pizza do seu jeito!</p>
+  </header>
+
+  <section>
+    <form>
+      <div class="form-group">
+        <label for="sabor">Escolha o sabor base</label>
+        <select id="sabor" name="sabor">
+          <option>Calabresa</option>
+          <option>Portuguesa</option>
+          <option>Brie com Damasco</option>
+          <option>Vegana</option>
+          <option>Chocolate com Morango</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="tamanho">Tamanho</label>
+        <select id="tamanho" name="tamanho">
+          <option>Broto</option>
+          <option>Média</option>
+          <option>Grande</option>
+          <option>Família</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="extras">Ingredientes extras</label>
+        <textarea id="extras" name="extras" rows="3" placeholder="Ex: borda recheada, sem cebola, etc."></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="pagamento">Forma de pagamento</label>
+        <select id="pagamento" name="pagamento">
+          <option>Pix</option>
+          <option>Cartão de crédito</option>
+          <option>Cartão de débito</option>
+          <option>Dinheiro</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="endereco">Endereço de entrega</label>
+        <input type="text" id="endereco" name="endereco" placeholder="Rua, número, bairro" required />
+      </div>
+
+      <button type="submit">Finalizar Pedido</button>
+    </form>
+  </section>
+
+</body>
+</html>
